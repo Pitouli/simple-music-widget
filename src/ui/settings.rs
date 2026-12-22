@@ -241,6 +241,9 @@ impl App {
         column.button(Action::OpenSettingsFolder, strings.open_settings_folder);
         column.separator();
         column.button(Action::Quit, strings.quit);
+        column.space(8.0);
+        let dim = column.ui.theme.dim_text();
+        column.label(&format!("{} {}", strings.version, env!("CARGO_PKG_VERSION")), dim);
         column.y + GAP - top
     }
 

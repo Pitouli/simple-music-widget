@@ -201,6 +201,17 @@ fn settings_scroll_in_a_low_window() {
 }
 
 #[test]
+fn settings_show_the_version() {
+    for language in [LanguageChoice::English, LanguageChoice::French] {
+        let (mut screen, _dir) = Screen::new(language);
+        screen.app.set_size((SIZE.0, 2000.0));
+        screen.app.refresh();
+        screen.click_action(Action::Settings);
+        assert!(screen.shows(&format!("Version {}", env!("CARGO_PKG_VERSION"))));
+    }
+}
+
+#[test]
 fn width_changes_with_the_slider_only() {
     let (mut screen, _dir) = Screen::new(LanguageChoice::English);
     screen.click_action(Action::Settings);

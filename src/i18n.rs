@@ -117,6 +117,7 @@ pub struct Strings {
     pub refresh_albums: &'static str,
     pub open_settings_folder: &'static str,
     pub quit: &'static str,
+    pub version: &'static str,
 }
 
 impl Strings {
@@ -190,6 +191,7 @@ const ENGLISH: Strings = Strings {
     refresh_albums: "Refresh the album list",
     open_settings_folder: "Open the settings folder",
     quit: "Quit the widget",
+    version: "Version",
 };
 
 const FRENCH: Strings = Strings {
@@ -238,6 +240,7 @@ const FRENCH: Strings = Strings {
     refresh_albums: "Actualiser la liste des albums",
     open_settings_folder: "Ouvrir le dossier des réglages",
     quit: "Quitter le widget",
+    version: "Version",
 };
 
 #[cfg(test)]
