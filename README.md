@@ -6,6 +6,10 @@ beginners, elderly people, or anyone who just wants to press a big button and he
 It sits on the right of the desktop, always in the same place. There is nothing to open, nothing to
 search for, and nothing to close by mistake.
 
+<p align="center">
+  <img src="assets/screenshot.webp" width="600" alt="Simple Music Widget on the right side of a Windows desktop: album cards with their cover, a Play button and a track list, then the current track, large buttons for previous track, next track, volume down and volume up, and a big red Stop the music button.">
+</p>
+
 - **One big button** plays all the music in random order. The same button stops it.
 - **One card per album**, with its cover and a "Play" button.
 - **Large controls**: previous, next, volume down, volume up.
